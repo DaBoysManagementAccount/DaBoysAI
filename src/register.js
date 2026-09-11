@@ -1,7 +1,8 @@
 import { Command, Option, register } from 'discord-hono'
 
 const commands = [
-  new Command('prompt', "Ask a prompt").options(new Option('prompt', 'Your prompt'))
+  new Command('prompt', "Ask a prompt").options(new Option('prompt', 'Your prompt')),
+  new Command('reset', 'reset chat history')
 ]
 
 register(

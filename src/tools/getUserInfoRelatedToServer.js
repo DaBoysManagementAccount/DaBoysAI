@@ -6,7 +6,7 @@ export function createGetUserInfoRelatedToServerTool(env) {
         description: "Get information about a Discord user that is related to the discord server (information like roles, and other server related stuff), you can find the userid from the query the user gives (USERID userid ASKS: QUESTION).",
 
         inputSchema: z.object({
-            userId: z.string().describe("The Discord user ID"),
+            userId: z.string().describe("Discord user ID as a string. Never convert it to a number."),
         }),
 
         execute: async ({ userId }) => {
